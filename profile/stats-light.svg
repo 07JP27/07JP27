@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">07JP27's GitHub Stats, Rank: A</title>
-        <desc id="descId">Total Stars Earned: 170, Total Commits  : 1965, Total PRs: 542, Total PRs Merged: 505, Merged PRs Percentage: 93.17, Total PRs Reviewed: 28, Total Issues: 374, Contributed to (last year): 22</desc>
+        <desc id="descId">Total Stars Earned: 170, Total Commits  : 1975, Total PRs: 542, Total PRs Merged: 505, Merged PRs Percentage: 93.17, Total PRs Reviewed: 28, Total Issues: 374, Contributed to (last year): 22</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 35.31686888191619;
+        stroke-dashoffset: 35.24275734012104;
       }
     }
   
